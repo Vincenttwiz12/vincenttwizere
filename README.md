@@ -1,62 +1,71 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,50:0EA5A4,100:38BDF8&height=220&section=header&text=Vincent%20Twizere&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full-stack%20developer%20%7C%20Building%20useful%20things%20for%20the%20web&descAlignY=60&descSize=16" alt="Animated banner introducing Vincent Twizere" />
+# vincenttwizere
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1100&color=2DD4BF&center=true&vCenter=true&width=600&lines=I+build+clean%2C+reliable+web+experiences;React+%C2%B7+Node.js+%C2%B7+MongoDB;Exploring+cloud+and+serverless+technologies" alt="Animated typing introduction" /></a>
+**Personal projects, code experiments, and learning notes by [Vincent Twizere](https://github.com/Vincenttwiz12).**
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit%20my%20site-0F766E?style=for-the-badge)](https://vincenttwizere-portifolio.vercel.app)
-[![Email](https://img.shields.io/badge/✉️_Email-Say%20hello-334155?style=for-the-badge)](mailto:v.twizere12@gmail.com)
-[![GitHub](https://img.shields.io/badge/⭐_GitHub-Follow%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vincenttwiz12)
-
-[About](#-about-me) · [Projects](#-featured-projects) · [Tech](#-tech-stack) · [Stats](#-github-dashboard)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0F766E?style=for-the-badge&logo=google-chrome&logoColor=white)](https://vincenttwizere-portifolio.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vincenttwiz12)
+[![Email](https://img.shields.io/badge/Email-Contact-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:v.twizere12@gmail.com)
 
 </div>
+
+## About
+
+This repository is a central space for Vincent Twizere's personal projects, code snippets, experiments, and technology learning. It is intended to document ideas, share practical work, and make it easy to explore and improve projects over time.
+
+## What you'll find here
+
+- Personal experiments and reusable code snippets
+- Work spanning web development and other technologies
+- Notes and examples developed while learning
+- Projects that demonstrate practical problem-solving
+
+## Featured projects
+
+| Project | Description | Links |
+| --- | --- | --- |
+| GREENBIT | An ongoing project available for exploration. | [Repository](https://github.com/Vincenttwiz12/GREENBIT) |
+| Portfolio | Personal portfolio website. | [Repository](https://github.com/Vincenttwiz12/p-portifolio) · [Live site](https://vincenttwizere-portifolio.vercel.app) |
+| DSE-API | A project focused on API development. | [Repository](https://github.com/Vincenttwiz12/DSE-API) |
+| Task Management App | An application for organizing and managing tasks. | [Repository](https://github.com/Vincenttwiz12/Task-Management-App) |
+
+## Using this repository
+
+No installation or build step is required for this README-only repository. Project-specific setup instructions should be available inside each linked project's repository.
+
+To browse the projects:
+
+```bash
+git clone https://github.com/Vincenttwiz12/vincenttwizere.git
+cd vincenttwizere
+```
+
+## Contributing
+
+Feedback, ideas, and collaborative suggestions are welcome.
+
+1. Fork the repository.
+2. Create a focused branch.
+3. Make and review your changes.
+4. Open a pull request with a clear description.
+
+For substantial ideas, consider opening an issue first to discuss the direction.
+
+## Connect
+
+- 🌐 [Portfolio](https://vincenttwizere-portifolio.vercel.app)
+- 💻 [GitHub](https://github.com/Vincenttwiz12)
+- ✉️ [Email](mailto:v.twizere12@gmail.com)
+
+## License
+
+A license has not yet been specified for this repository. All rights are reserved by the author unless a license is added in the future.
 
 ---
 
-## 👋 About me
-
-I'm Vincent, a full-stack developer who enjoys building scalable, efficient web applications. I like turning ideas into clean, reliable web experiences and am always learning—especially about cloud technologies and serverless systems.
-
-- 🧰 I build with **React, Node.js, and MongoDB**.
-- ☁️ Currently exploring **cloud technologies and serverless architectures**.
-- 🤝 Open to collaborating on open-source projects and thoughtful web products.
-- 💬 Ask me about full-stack development, web application best practices, or what I'm learning.
-
-## 🚀 Featured projects
-
-| Project | Take a look |
-| --- | --- |
-| 🌿 **GREENBIT** | [Explore the project](https://github.com/Vincenttwiz12/GREENBIT) |
-| 💼 **Portfolio** | [View the code](https://github.com/Vincenttwiz12/p-portifolio) · [Visit the live site](https://vincenttwizere-portifolio.vercel.app) |
-| 🔌 **DSE-API** | [Explore the API](https://github.com/Vincenttwiz12/DSE-API) |
-| ✅ **Task Management App** | [Explore the application](https://github.com/Vincenttwiz12/Task-Management-App) |
-
-## 🛠️ Tech stack
-
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-</p>
-
-## 📊 GitHub dashboard
-
 <div align="center">
 
-<a href="https://github.com/Vincenttwiz12"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Vincenttwiz12&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="Vincent's GitHub stats" /></a>
-<a href="https://github.com/Vincenttwiz12?tab=repositories"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vincenttwiz12&layout=compact&hide_border=true&theme=tokyonight" alt="Vincent's most-used languages" /></a>
-
-<a href="https://github.com/Vincenttwiz12"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Vincenttwiz12&hide_border=true&theme=tokyonight" alt="Vincent's GitHub contribution streak" /></a>
-
-</div>
-
-<div align="center">
-
-### 💬 Have an idea or want to collaborate?
-
-[Send me an email](mailto:v.twizere12@gmail.com) · [Visit my portfolio](https://vincenttwizere-portifolio.vercel.app)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:0EA5A4,100:0F766E&height=100&section=footer" alt="Decorative wave footer" />
+Thanks for visiting and exploring the work.
 
 </div>
